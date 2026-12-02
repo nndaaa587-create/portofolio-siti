@@ -1,0 +1,107 @@
+*{
+  margin:0; padding:0; box-sizing:border-box;
+  font-family: "Times New Roman", serif;
+}
+body{ background:#D87093; color:#000; }
+
+
+nav{
+  background:pink;
+  display:flex;
+  justify-content:space-around;
+  padding:15px 0;
+  position:sticky; top:0;
+}
+nav a{ color:white; text-decoration:none; font-size:20px; }
+
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:30px;
+  padding:40px 20px;
+}
+.spider-profil{
+  width:180px; height:180px;
+  object-fit:cover;
+  border-radius:50%;
+}
+.hero-teks{ width:50%; }
+.hero-teks h1{ font-size:38px; line-height:1.1; }
+.hero-teks p{ font-size:18px; margin-top:5px; }
+
+
+.tentang{ padding:20px; text-align:center; }
+.tentang h2{ font-size:38px; }
+.sub{ font-size:18px; max-width:500px; margin:5px auto 20px; }
+.skills {
+  background: linear-gradient(to right, #B9E7A8 50%, white 50%);
+  padding: 20px;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-family: "Times New Roman", serif;
+}
+
+.skill-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.kartu {
+  background: #A9A9A9;
+  width: 30%;
+  padding: 35px 0;
+  border-radius: 18px;
+  font-size: 18px;
+  font-family: "Times New Roman", serif;
+}
+
+.projek{ padding:20px; text-align:center; }
+.projek h2{ font-size:34px; }
+.projek-item{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  text-align:left;
+  margin:20px 0;
+}
+.projek-item img{ width:55%; border:1px solid #ddd; }
+.projek-teks{ width:45%; }
+.projek-teks h3{ font-size:22px; }
+.projek-teks p{ font-size:18px; }
+
+
+.kontak{ padding:20px; text-align:center; }
+.kontak h2{ font-size:32px; }
+.form-kontak{
+  background:#A9A9A9;
+  width:90%; max-width:400px;
+  margin:20px auto;
+  padding:30px 20px;
+  text-align:left;
+  display:flex; flex-direction:column; gap:8px;
+}
+.form-kontak input, .form-kontak textarea{
+  width:100%; padding:12px; border:none; border-radius:3px; font-size:16px;
+}
+.form-kontak button{
+  margin-top:10px; padding:10px;
+  background:#00698A; color:white; border:none; font-size:16px; cursor:pointer;
+}
+footer{ background:white; text-align:center; padding:10px; font-size:18px; }
+
+
+@media(max-width:600px){
+  .hero-teks h1{ font-size:30px; }
+  .foto-profil{ width:140px; height:140px; }
+  .tentang-isi{ flex-direction:column; }
+  .tentang-kiri, .skill{ width:100%; }
+  .projek-item{ flex-direction:column; }
+  .projek-item img, .projek-teks{ width:100%; }
+}
